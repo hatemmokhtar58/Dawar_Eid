@@ -1,0 +1,28 @@
+# Root level
+*.bat
+*.ps1
+*.exe
+*.msi
+*.zip
+Herd-*
+xampp-*
+composer*.exe
+php-*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backend
+backend/vendor/
+backend/.env
+backend/storage/logs/*.log
+backend/bootstrap/cache/
+backend/public/hot
+backend/public/storage
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.production
